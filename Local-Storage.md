@@ -6,7 +6,6 @@ localStorage is a property that allows JavaScript sites and apps to save key/val
 
 * Have to constantly keep back up of data to prevent loss
 * The user is completely responsible for the safety of the data
-* It is more difficult to share your data with others e.g. you need to upload on a hosted server and then either send an email or a link to the intended user
 * Takes up more storage space if you store locally
 
 ## Testing
