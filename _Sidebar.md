@@ -1,2 +1,2 @@
-* **[Broadband internet](https://github.com/benl95/progressive-web-apps-2021/wiki/Breedband-internet)**
+* **[Broadband internet](https://github.com/benl95/progressive-web-apps-2021/wiki/Broadband-Internet)**
 * **[Local storage]()**
