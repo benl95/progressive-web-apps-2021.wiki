@@ -11,8 +11,16 @@ localStorage is a property that allows JavaScript sites and apps to save key/val
 
 ## Testing
 
+I didn't find a way to disable local storage manually. But apparently local storage can also be disabled if you disable your cookies. So I used this for testing
+
+On Bol.com when I disable local storage the page is loaded ands requests to accept the cookies. If I click on the cookies the button doens't react and I'm basically stuck on this page.
+
 <img width="1439" alt="Schermafbeelding 2021-03-12 om 12 04 41" src="https://user-images.githubusercontent.com/43675725/110932208-74b84d80-832b-11eb-8335-4a6f658eb355.png">
 
+Logged out from my account and my preferred channels aren't shown.
+
 <img width="1434" alt="Schermafbeelding 2021-03-12 om 12 05 58" src="https://user-images.githubusercontent.com/43675725/110932287-90235880-832b-11eb-9068-df03885830cd.png">
+
+On Amazon.com I can't accept the cookies, but this is probably because cookies are also disabled. When I try to order something the button the continue button isn't responsive and I'm stuck on the page again.
 
 <img width="1440" alt="Schermafbeelding 2021-03-12 om 12 05 30" src="https://user-images.githubusercontent.com/43675725/110932326-9fa2a180-832b-11eb-92fe-45f1c8516e3f.png">
